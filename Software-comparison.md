@@ -10,7 +10,8 @@ different softwares and their support for different file formats.
 
 | Name                                                           | OS    | License     |  DWG | DXF| STL | Gcode | SVG | Bitmap trace |
 | -------------------------------------------------------------- | ------| ----------- |  --- | ---| --- | ----- | ----- | ------ |
-| [UGS Platform](http://winder.github.io/ugs_website/)           | M,W,L | GPLv3       | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [UGS Platform](http://winder.github.io/ugs_website/)           | M,W,L | GPLv3       | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [UGS FX](http://winder.github.io/ugs_website/)                 | M,W,L | GPLv3       | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [Fusion 360](https://www.autodesk.se/products/fusion-360/)     | M,W   | Commercial  | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: ||
 | [FreeCad](https://www.freecadweb.org/)                         | M,W,L | LGPLv2+     | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: ||
 | [Inventables Easel](http://easel.inventables.com/)             | Web   | Free to use | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -31,7 +32,8 @@ A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2
 
 | Name                                                 | OS    | Controllers | Language   | License | CLI | WebUI | Gamepad | Overrides | Editor |
 | ---------------------------------------------------- | ------| ----------- | ---------- | ------- | --- | ----- | ------- | --------- | ------- |
-| [UGS Platform](http://winder.github.io/ugs_website/) | L,M,W | G,T,G2,S    | Java       | GPLv3   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [UGS Platform](http://winder.github.io/ugs_website/) | L,M,W | G,T,G2,S,GH | Java       | GPLv3   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [UGS FX](http://winder.github.io/ugs_website/)       | L,M,W | G,T,G2,S,GH | Java       | GPLv3   | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: |  |
 | [UGS Classic](http://winder.github.io/ugs_website/)  | L,M,W | G,T,G2,S    | Java       | GPLv3   | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | :x: |
 | [gSender](https://sienci.com/gsender/)               | L,M,W | G           | Javascript | GPLv3   |     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |
 | [bCNC](https://github.com/vlachoudis/bCNC)           | L,M,W | G,S         | Python     | GPLv2   |     | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | 
@@ -55,7 +57,7 @@ A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2
 | [GRBL-Plotter](https://github.com/svenhb/GRBL-Plotter)| W    | G           | C#         | GPLv3   |     |  | | :heavy_check_mark: | :heavy_check_mark: |                    
 
 _* **OS:** L=Linux, M=MacOSX, W=Windows_ <br/>
-_* **Controllers:** G=GRBL, T=TinyG, G2=g2core, S=Smoothieware, M=Marlin_ <br/>
+_* **Controllers:** G=GRBL, T=TinyG, G2=g2core, S=Smoothieware, M=Marlin_, GH=grblHAL <br/>
 _* **CLI:** Command Line Interface for interacting with the software without a GUI_
 
 
