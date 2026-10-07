@@ -22,7 +22,6 @@ different softwares and their support for different file formats.
 | EstlCAM                                                        |       |             | | | | | | |
 | CamBAM                                                         |       |             | | | | | | |
 | [Templatemaker](https://www.templatemaker.nl/)                 | Web   | Free to use | | :heavy_check_mark: | | | :heavy_check_mark:| |
-| [karmyogi](https://karmyogi.hjlabs.in/) | Web | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
       
 _* **OS:** L=Linux, M=MacOSX, W=Windows_ <br/>
 
@@ -43,7 +42,6 @@ A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2
 | [CNC-GCode-Controller](https://github.com/pknoe3lh/cncgcodecontroller) | W?    | M | Java | MIT   |     |  | | |
 | [SourceRabbit](https://github.com/nsiatras/sourcerabbit-gcode-sender)  | L,M,W | G | Java | GPLv2 | :x: | :x: | :x: | :x: | :x: |
 | [Candle](https://github.com/Denvi/Candle)            | L,W   | G           | C++        | GPLv3   |     |  | | |
-| [karmyogi](https://karmyogi.hjlabs.in/) | Desktop, Mobile Chromium | G,T,G2,S,M | Javascript | MIT | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [GRBLWeb](http://xyzbots.com/grblweb.html)           | L,M,W | G           | Javascript | AGPL    |     | :heavy_check_mark: | | |
 | [Pronterface](http://www.pronterface.com/)           | L,M,W | M           | Python     | GPLv3   |     |  | | |
 | [UCCNC](https://cncdrive.com/UCCNC.html)             | W     | ?           | ?          | ?       |     |  | | |
