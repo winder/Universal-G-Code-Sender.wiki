@@ -22,6 +22,7 @@ different softwares and their support for different file formats.
 | EstlCAM                                                        |       |             | | | | | | |
 | CamBAM                                                         |       |             | | | | | | |
 | [Templatemaker](https://www.templatemaker.nl/)                 | Web   | Free to use | | :heavy_check_mark: | | | :heavy_check_mark:| |
+| [CNC3D Design Suite](https://www.cnc3d.com.au/commander) | W | Free to use | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
       
 _* **OS:** L=Linux, M=MacOSX, W=Windows_ <br/>
 
@@ -53,6 +54,7 @@ A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2
 | [FabMo](http://gofabmo.org/)                         | W,M,L | G2          | Javascript | Apache-2.0 |  |  | | |
 | [GridBot](https://github.com/GridSpace/grid-bot)     | L,M   | M           | Javascript | MIT     | :heavy_check_mark: | :heavy_check_mark: | | |
 | [GRBL-Plotter](https://github.com/svenhb/GRBL-Plotter)| W    | G           | C#         | GPLv3   |     |  | | :heavy_check_mark: | :heavy_check_mark: |                    
+| [CNC3D Commander](https://www.cnc3d.com.au/commander) | W | G,GH | .NET | Free to use | | | :heavy_check_mark: | :heavy_check_mark: | |
 
 _* **OS:** L=Linux, M=MacOSX, W=Windows_ <br/>
 _* **Controllers:** G=GRBL, T=TinyG, G2=g2core, S=Smoothieware, M=Marlin_, GH=grblHAL <br/>
