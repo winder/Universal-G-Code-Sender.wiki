@@ -16,7 +16,7 @@ different softwares and their support for different file formats.
 | [FreeCad](https://www.freecadweb.org/)                         | M,W,L | LGPLv2+     | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: ||
 | [Inventables Easel](http://easel.inventables.com/)             | Web   | Free to use | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [Kiri:Moto](https://grid.space/kiri/)                          | Web   | MIT         | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: ||
-| [EdgeWright](https://edgewright.ai/)                           | Web   | Free plan / Commercial | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [EdgeWright](https://edgewright.ai/)                           | Web   | Free plan / Commercial | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [Carbide Create](https://carbide3d.com/carbidecreate/)         |       |             | | | | | | |
 | MakerCAM                                                       |       |             | | | | | | |
 | [F-Engrave](https://www.scorchworks.com/Fengrave/fengrave.html)| W     | ?           | | | | | | |
